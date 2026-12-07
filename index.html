@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harshada | Portfolio</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+    body { font-family: Arial, sans-serif; color: #203047; background: #f5f9ff; line-height: 1.6; }
+    header { position: sticky; top: 0; z-index: 10; display: flex; justify-content: space-between; align-items: center; padding: 18px 8%; background: #fff; box-shadow: 0 2px 12px #dce7f5; }
+    .logo { color: #1769aa; font-size: 26px; font-weight: 800; }
+    nav { display: flex; flex-wrap: wrap; gap: 22px; }
+    nav a { color: #203047; text-decoration: none; font-weight: 600; }
+    nav a:hover { color: #1685d9; }
+    section { padding: 75px 10%; text-align: center; }
+    .hero { min-height: 82vh; display: flex; flex-direction: column; justify-content: center; align-items: center; background: linear-gradient(135deg, #e5f2ff, #f7fbff); }
+    .eyebrow { color: #1685d9; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; }
+    h1 { margin: 12px 0; color: #14558b; font-size: clamp(42px, 7vw, 64px); line-height: 1.15; }
+    .hero h2 { margin-bottom: 14px; font-size: clamp(21px, 3vw, 29px); color: #304b68; }
+    .hero p, .about p { max-width: 690px; color: #53677e; font-size: 18px; }
+    .button { display: inline-block; margin-top: 25px; padding: 12px 27px; border-radius: 7px; background: #1769aa; color: white; text-decoration: none; font-weight: 700; }
+    .button:hover { background: #0d4f87; }
+    .section-title { margin-bottom: 28px; color: #14558b; font-size: 34px; }
+    .cards { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
+    .card { width: min(100%, 230px); padding: 25px 20px; background: white; border: 1px solid #e1ecf8; border-radius: 13px; box-shadow: 0 7px 22px #dce8f5; }
+    .card h3 { margin-bottom: 10px; color: #1769aa; }
+    .card p { color: #5b6e82; }
+    .contact { background: #e8f3ff; }
+    .contact p { margin: 8px 0; }
+    footer { padding: 22px; background: #14558b; color: white; text-align: center; }
+    @media (max-width: 700px) {
+      header { flex-direction: column; gap: 12px; }
+      nav { justify-content: center; gap: 12px 18px; }
+      section { padding: 58px 7%; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Harshada.</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <p class="eyebrow">Student · Aspiring Developer</p>
+    <h1>Hi, I'm Harshada!</h1>
+    <h2>Welcome to My Portfolio</h2>
+    <p>I'm a student who enjoys learning new technologies, solving problems, and creating simple, useful websites. Explore my skills and projects below.</p>
+    <a class="button" href="#projects">View My Projects</a>
+  </section>
+
+  <section class="about" id="about">
+    <h2 class="section-title">About Me</h2>
+    <p>Hello! I'm Harshada, a student and aspiring developer passionate about technology and web development. I enjoy building projects, learning programming concepts, and improving my skills step by step. I'm looking forward to new opportunities to learn and grow.</p>
+  </section>
+
+  <section id="skills">
+    <h2 class="section-title">My Skills</h2>
+    <div class="cards">
+      <div class="card"><h3>HTML</h3><p>Creating structured web pages.</p></div>
+      <div class="card"><h3>CSS</h3><p>Styling clean and responsive layouts.</p></div>
+      <div class="card"><h3>JavaScript</h3><p>Learning interactive web features.</p></div>
+      <div class="card"><h3>Programming</h3><p>Practising logic and problem solving.</p></div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2 class="section-title">My Projects</h2>
+    <div class="cards">
+      <div class="card"><h3>Student Management System</h3><p>A basic website concept for organizing student details, attendance, and marks.</p></div>
+      <div class="card"><h3>Personal Portfolio</h3><p>A website introducing me, my skills, and my learning journey.</p></div>
+      <div class="card"><h3>Web Design Practice</h3><p>Small HTML and CSS exercises created while learning web development.</p></div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <p>I'd be happy to connect!</p>
+    <p>Email: <strong>yourmail@example.com</strong></p>
+    <a class="button" href="mailto:yourmail@example.com">Send Me an Email</a>
+  </section>
+
+  <footer>
+    <p>© 2026 Harshada | Designed with care</p>
+  </footer>
+</body>
+</html>
